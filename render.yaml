@@ -19,7 +19,7 @@ services:
         sync: false
       # Same agent URL the web uses (knowledge + ASR + TTS)
       - key: WAKILIBOT_AGENT_URL
-        value: https://wakilibot-agent-0wm0.onrender.com
+        value: https://agent.wakilibot.com
       - key: IVR_DEFAULT_LANGUAGE
         value: en
       - key: IVR_PUBLIC_BASE_URL

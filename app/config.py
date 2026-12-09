@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 load_dotenv(ROOT / ".env")
 
 # Same agent the web uses for knowledge + ASR + TTS (Render).
-DEFAULT_AGENT_URL = "https://wakilibot-agent-0wm0.onrender.com"
+DEFAULT_AGENT_URL = "https://agent.wakilibot.com"
 
 
 def _public_base() -> str:

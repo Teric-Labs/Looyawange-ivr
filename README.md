@@ -55,7 +55,7 @@ Render can run this Dockerfile as a **Web Service**.
 
 | Variable | Value |
 |----------|--------|
-| `WAKILIBOT_AGENT_URL` | `https://wakilibot-agent-0wm0.onrender.com` (web knowledge + `/transcribe` + `/tts`) |
+| `WAKILIBOT_AGENT_URL` | `https://agent.wakilibot.com` (web knowledge + `/transcribe` + `/tts`) |
 | `IVR_PUBLIC_BASE_URL` | `https://looyawange-ivr.onrender.com` |
 | `AT_ENV` / `AT_USERNAME` / `AT_API_KEY` | Sandbox first |
 | `AT_VOICE_NUMBER` | When you have the Voice number |

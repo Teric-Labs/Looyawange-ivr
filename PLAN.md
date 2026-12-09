@@ -175,7 +175,7 @@ Same agent user id pattern as USSD/SMS: `ivr:+256…` so flows survive across tu
 | `AT_ENV` | `sandbox` \| `production` |
 | `AT_VOICE_NUMBER` | AT voice number (+…) |
 | `IVR_PUBLIC_BASE_URL` | Public HTTPS base for callbacks + `<Play>` URLs |
-| `WAKILIBOT_AGENT_URL` | e.g. `https://wakilibot-agent-0wm0.onrender.com` |
+| `WAKILIBOT_AGENT_URL` | e.g. `https://agent.wakilibot.com` |
 | `IVR_DEFAULT_LANGUAGE` | `en` default |
 
 Reuse the same sandbox API key already used for USSD/SMS in `Wakilibot-agent/.env` (do not commit secrets).
